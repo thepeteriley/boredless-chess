@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <atom:link href="https://thepeteriley.github.io/boredless-chess/feed.xml" rel="self" type="application/rss+xml" />
+    <title>Boredless Chess</title>
+    <link>https://thepeteriley.github.io/boredless-chess/</link>
+    <language>en-GB</language>
+    <description>Narrated with an AI-generated voice. Learn to play chess without looking at a board. Follow short spoken exercises, answer during the silence, then check your mental board against the answer. Start with Day 1 and score eight out of ten before moving on.</description>
+    <itunes:author>Boredless Chess</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Mon, 28 Dec 2026 22:45:00 GMT</lastBuildDate>
+    <itunes:image href="https://thepeteriley.github.io/boredless-chess/cover.jpg" />
+    <itunes:category text="Leisure">
+      <itunes:category text="Games" />
+    </itunes:category>
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <image>
+      <url>https://thepeteriley.github.io/boredless-chess/cover.jpg</url>
+      <title>Boredless Chess</title>
+      <link>https://thepeteriley.github.io/boredless-chess/</link>
+    </image>
+    <item>
+      <title>Day 2 — Moving Through the Mental Board</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day2</link>
+      <description>Narrated with an AI-generated voice. Remember a turn, retrace a route and follow four pawn moves in the Caro-Kann Defence. The mastery quiz starts at 8:39 and the optional retest at 11:43.</description>
+      <pubDate>Mon, 28 Dec 2026 22:45:00 GMT</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>872</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-002</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-002.mp3" length="14375759" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Day 1 — Building the Mental Chessboard</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day1</link>
+      <description>Narrated with an AI-generated voice. Locate the corners and centre, work out square colours and trace both long diagonals. The mastery quiz starts at 9:47 and the optional retest at 12:24.</description>
+      <pubDate>Mon, 28 Dec 2026 22:44:00 GMT</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>888</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-001</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-001.mp3" length="14619010" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
