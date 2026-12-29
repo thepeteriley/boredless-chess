@@ -9,7 +9,7 @@
     <itunes:author>Boredless Chess</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Tue, 29 Dec 2026 17:29:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:20:31 GMT</lastBuildDate>
     <itunes:image href="https://thepeteriley.github.io/boredless-chess/cover.jpg" />
     <itunes:category text="Leisure">
       <itunes:category text="Games" />
@@ -22,6 +22,30 @@
       <title>Boredless Chess</title>
       <link>https://thepeteriley.github.io/boredless-chess/</link>
     </image>
+    <item>
+      <title>Day 6 — Tracking the Queen in the Scandinavian</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day6</link>
+      <description>Narrated with an AI-generated voice. Follow two captures on D5 in the Scandinavian Defence. Compare two queen retreats and work out when the knight is pinned. The mastery quiz starts at 8:39 and the optional retest at 11:43.</description>
+      <pubDate>Tue, 29 Dec 2026 20:20:31 GMT</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>871</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-006</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-006.mp3?v=2" length="14357801" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Day 5 — The London and the Slav</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day5</link>
+      <description>Narrated with an AI-generated voice. Compare the London System and Slav Defence. Track the C pawns and find the bishop’s route before the pawn chain closes. The mastery quiz starts at 7:50 and the optional retest at 10:50.</description>
+      <pubDate>Tue, 29 Dec 2026 20:20:30 GMT</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>822</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-005</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-005.mp3?v=2" length="13576187" type="audio/mpeg" />
+    </item>
     <item>
       <title>Day 4 — Opening the Diagonals</title>
       <link>https://thepeteriley.github.io/boredless-chess/#day4</link>
