@@ -9,7 +9,7 @@
     <itunes:author>Boredless Chess</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Mon, 28 Dec 2026 23:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:29:45 GMT</lastBuildDate>
     <itunes:image href="https://thepeteriley.github.io/boredless-chess/cover.jpg" />
     <itunes:category text="Leisure">
       <itunes:category text="Games" />
@@ -25,50 +25,50 @@
     <item>
       <title>Day 4 — Opening the Diagonals</title>
       <link>https://thepeteriley.github.io/boredless-chess/#day4</link>
-      <description>Narrated with an AI-generated voice. Trace bishop moves, find the first blocker and update the board after captures in the opening of Paul Morphy’s Opera Game. The mastery quiz starts at 8:23 and the optional retest at 11:27.</description>
+      <description>Narrated with an AI-generated voice. Trace the Italian Game and follow the Philidor Defence and two captures in the opening of Paul Morphy’s Opera Game. The mastery quiz starts at 8:37 and the optional retest at 11:40.</description>
       <pubDate>Mon, 28 Dec 2026 23:45:00 GMT</pubDate>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>863</itunes:duration>
+      <itunes:duration>877</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <guid isPermaLink="false">boredless-chess-day-004</guid>
-      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-004.mp3" length="14231543" type="audio/mpeg" />
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-004.mp3?v=2" length="14444703" type="audio/mpeg" />
     </item>
     <item>
       <title>Day 3 — Following a Knight</title>
       <link>https://thepeteriley.github.io/boredless-chess/#day3</link>
-      <description>Narrated with an AI-generated voice. Find knight jumps in pairs, link two jumps and track all four knights around the central pawns. The mastery quiz starts at 8:03 and the optional retest at 11:09.</description>
+      <description>Narrated with an AI-generated voice. Find knight jumps in pairs, link two jumps and reach the Four Knights Game by two move orders. The mastery quiz starts at 8:15 and the optional retest at 11:21.</description>
       <pubDate>Mon, 28 Dec 2026 23:44:00 GMT</pubDate>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>845</itunes:duration>
+      <itunes:duration>868</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <guid isPermaLink="false">boredless-chess-day-003</guid>
-      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-003.mp3" length="13936040" type="audio/mpeg" />
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-003.mp3?v=2" length="14297575" type="audio/mpeg" />
     </item>
     <item>
       <title>Day 2 — Moving Through the Mental Board</title>
       <link>https://thepeteriley.github.io/boredless-chess/#day2</link>
-      <description>Narrated with an AI-generated voice. Remember a turn, retrace a route and follow four pawn moves in the Caro-Kann Defence. The mastery quiz starts at 8:39 and the optional retest at 11:43.</description>
+      <description>Narrated with an AI-generated voice. Remember a turn, retrace a route and follow four pawn moves in the Caro-Kann and Slav Defences. The mastery quiz starts at 8:52 and the optional retest at 11:56.</description>
       <pubDate>Mon, 28 Dec 2026 22:45:00 GMT</pubDate>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>872</itunes:duration>
+      <itunes:duration>895</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <guid isPermaLink="false">boredless-chess-day-002</guid>
-      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-002.mp3" length="14375759" type="audio/mpeg" />
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-002.mp3?v=2" length="14733532" type="audio/mpeg" />
     </item>
     <item>
       <title>Day 1 — Building the Mental Chessboard</title>
       <link>https://thepeteriley.github.io/boredless-chess/#day1</link>
-      <description>Narrated with an AI-generated voice. Locate the corners and centre, work out square colours and trace both long diagonals. The mastery quiz starts at 9:47 and the optional retest at 12:24.</description>
+      <description>Narrated with an AI-generated voice. Locate the corners and centre, work out square colours and trace both long diagonals. The mastery quiz starts at 9:51 and the optional retest at 12:28.</description>
       <pubDate>Mon, 28 Dec 2026 22:44:00 GMT</pubDate>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>888</itunes:duration>
+      <itunes:duration>891</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <guid isPermaLink="false">boredless-chess-day-001</guid>
-      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-001.mp3" length="14619010" type="audio/mpeg" />
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-001.mp3?v=2" length="14678778" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
