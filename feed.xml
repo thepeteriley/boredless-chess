@@ -9,7 +9,7 @@
     <itunes:author>Boredless Chess</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Tue, 29 Dec 2026 20:20:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:25:39 GMT</lastBuildDate>
     <itunes:image href="https://thepeteriley.github.io/boredless-chess/cover.jpg" />
     <itunes:category text="Leisure">
       <itunes:category text="Games" />
@@ -22,6 +22,54 @@
       <title>Boredless Chess</title>
       <link>https://thepeteriley.github.io/boredless-chess/</link>
     </image>
+    <item>
+      <title>Day 10 — Eight Moves of the Opera Game</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day10</link>
+      <description>Narrated with an AI-generated voice. Return to Paul Morphy’s Opera Game in Paris. Follow both queens and find the two targets after 7.Qb3, then play through 8...c6. The mastery quiz starts at 5:20 and the optional retest at 7:58.</description>
+      <pubDate>Wed, 30 Dec 2026 21:25:39 GMT</pubDate>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>615</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-010</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-010.mp3?v=2" length="10250501" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Day 9 — Three Knights in the Najdorf Sicilian</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day9</link>
+      <description>Narrated with an AI-generated voice. Follow three knights in the Najdorf Sicilian and reconstruct the position after 7.f4. The mastery quiz starts at 5:15 and the optional retest at 7:45.</description>
+      <pubDate>Wed, 30 Dec 2026 21:25:38 GMT</pubDate>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>595</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-009</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-009.mp3?v=2" length="9943314" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Day 8 — Pressure on D4 in the Advance French</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day8</link>
+      <description>Narrated with an AI-generated voice. Hold the pawn chain in the Advance French and track the pressure on D4 through two captures. The mastery quiz starts at 5:27 and the optional retest at 8:01.</description>
+      <pubDate>Wed, 30 Dec 2026 21:25:37 GMT</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>614</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-008</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-008.mp3?v=2" length="10246333" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Day 7 — The Bishop’s Route in the Ruy Lopez</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day7</link>
+      <description>Narrated with an AI-generated voice. Follow the white bishop from F1 to B5, A4 and B3 in the Spanish Opening. Reconstruct the back rank after castling. The mastery quiz starts at 5:23 and the optional retest at 7:54.</description>
+      <pubDate>Wed, 30 Dec 2026 21:25:36 GMT</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>606</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-007</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-007.mp3?v=2" length="10108822" type="audio/mpeg" />
+    </item>
     <item>
       <title>Day 6 — Tracking the Queen in the Scandinavian</title>
       <link>https://thepeteriley.github.io/boredless-chess/#day6</link>
