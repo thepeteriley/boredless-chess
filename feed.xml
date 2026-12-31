@@ -9,7 +9,7 @@
     <itunes:author>Boredless Chess</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 31 Dec 2026 00:05:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:28:51 GMT</lastBuildDate>
     <itunes:image href="https://thepeteriley.github.io/boredless-chess/cover.jpg" />
     <itunes:category text="Leisure">
       <itunes:category text="Games" />
@@ -145,13 +145,13 @@
     <item>
       <title>Day 0 — A Year of Blindfold Chess</title>
       <link>https://thepeteriley.github.io/boredless-chess/#day0</link>
-      <description>Narrated by North, an AI voice. Start here. Follow an entire game by ear, keep track of the moves between diagrams in a chess book and work towards playing a friend blindfold. Hear the plan for 365 daily lessons.</description>
+      <description>Narrated by North, an AI voice. Learn to follow a game by ear, visualise moves between diagrams in a chess book and play blindfold with confidence. Short daily exercises build these skills over a year. Feedback on the lessons is welcome.</description>
       <pubDate>Thu, 31 Dec 2026 00:05:32 GMT</pubDate>
       <itunes:episodeType>trailer</itunes:episodeType>
-      <itunes:duration>129</itunes:duration>
+      <itunes:duration>62</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <guid isPermaLink="false">boredless-chess-day-000</guid>
-      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-000.mp3?v=3" length="2483546" type="audio/mpeg" />
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-000.mp3?v=4" length="1415660" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
