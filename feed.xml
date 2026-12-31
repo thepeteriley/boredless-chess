@@ -9,7 +9,7 @@
     <itunes:author>Boredless Chess</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 31 Dec 2026 19:16:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:42:36 GMT</lastBuildDate>
     <itunes:image href="https://thepeteriley.github.io/boredless-chess/cover.jpg" />
     <itunes:category text="Leisure">
       <itunes:category text="Games" />
@@ -22,6 +22,42 @@
       <title>Boredless Chess</title>
       <link>https://thepeteriley.github.io/boredless-chess/</link>
     </image>
+    <item>
+      <title>Day 13 — Knight Forks and the Opera Game</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day13</link>
+      <description>Narrated by North, an AI voice. Use knight forks to win two rooks. Follow Paul Morphy’s Opera Game through 11...Nbd7 and locate the two pins. The mastery quiz starts at 10:04 and the optional retest at 12:52.</description>
+      <pubDate>Thu, 31 Dec 2026 20:42:35 GMT</pubDate>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>920</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-013</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-013.mp3?v=3" length="15141455" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Day 12 — Two Queen Mates and the Advance French</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day12</link>
+      <description>Narrated by North, an AI voice. Find two queen mates in opposite corners. Follow the Advance French through 9.Be3 and track three attackers on D4. The mastery quiz starts at 9:28 and the optional retest at 12:10.</description>
+      <pubDate>Thu, 31 Dec 2026 20:42:32 GMT</pubDate>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>872</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-012</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-012.mp3?v=3" length="14372424" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Day 11 — Two Rook Mates and the Spanish Opening</title>
+      <link>https://thepeteriley.github.io/boredless-chess/#day11</link>
+      <description>Narrated by North, an AI voice. Solve two rook mates in one, then return to the Ruy Lopez and compare the back ranks after both sides castle. The mastery quiz starts at 9:26 and the optional retest at 12:04.</description>
+      <pubDate>Thu, 31 Dec 2026 20:42:28 GMT</pubDate>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>862</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-011</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-011.mp3?v=3" length="14206076" type="audio/mpeg" />
+    </item>
     <item>
       <title>Day 10 — Eight Moves of the Opera Game</title>
       <link>https://thepeteriley.github.io/boredless-chess/#day10</link>
