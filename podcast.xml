@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <atom:link href="https://thepeteriley.github.io/boredless-chess/podcast.xml" rel="self" type="application/rss+xml" />
+    <title>Boredless Chess</title>
+    <link>https://thepeteriley.github.io/boredless-chess/listen.html</link>
+    <language>en-GB</language>
+    <description>Narrated by North, an AI voice. Learn to play chess without looking at a board. Follow short spoken exercises, answer during the silence, then check your mental board against the answer. Start with Day 0 for the four goals of this 365-day course. From Day 1, aim for eight out of ten before moving on.</description>
+    <itunes:author>Boredless Chess</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Fri, 01 Jan 2027 19:33:32 GMT</lastBuildDate>
+    <itunes:image href="https://thepeteriley.github.io/boredless-chess/cover.jpg" />
+    <itunes:category text="Leisure">
+      <itunes:category text="Games" />
+    </itunes:category>
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <image>
+      <url>https://thepeteriley.github.io/boredless-chess/cover.jpg</url>
+      <title>Boredless Chess</title>
+      <link>https://thepeteriley.github.io/boredless-chess/listen.html</link>
+    </image>
+    <item>
+      <title>Day 1 — Building the Mental Chessboard</title>
+      <link>https://thepeteriley.github.io/boredless-chess/listen.html#day1</link>
+      <description>Narrated by North, an AI voice. Locate the corners and centre, work out square colours and trace both long diagonals. The mastery quiz starts at 9:51 and the optional retest at 12:28.</description>
+      <pubDate>Fri, 01 Jan 2027 19:33:32 GMT</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>891</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-001</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-001.mp3?v=3" length="14678769" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Day 0 — A Year of Blindfold Chess</title>
+      <link>https://thepeteriley.github.io/boredless-chess/listen.html#day0</link>
+      <description>Narrated by North, an AI voice. Improve your visualisation skills, read a chess book from diagram to diagram, follow a blindfold game by ear and play your own game of blindfold chess. Short daily exercises build these skills over a year. Feedback on the lessons is welcome.</description>
+      <pubDate>Fri, 01 Jan 2027 19:33:31 GMT</pubDate>
+      <itunes:episodeType>trailer</itunes:episodeType>
+      <itunes:duration>69</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">boredless-chess-day-000</guid>
+      <enclosure url="https://thepeteriley.github.io/boredless-chess/day-000.mp3?v=5" length="1515552" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
